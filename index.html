@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="nav">
+            <ul>
+                <li><a href="#acceuil"><span>Acceuil</span></a></li>
+                <li><a href="#apropos">A propos</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="acceuil" class="acceuil">
+        <div class="acceuilp">
+            <p>
+                Je suis <span>Celys Fritz-Gérald</span>, Un jeune passionné<br> par le Developpement Web et le Design !
+            </p>
+            <a href="projet.pdf" target="_blank" class="btn">Voir Mes Projets</a>
+        </div>
+        <div class="imacceuil">
+            <img src="BR1.png" width="400" height="200" class="imacceuil">
+        </div>
+    </section>
+    <section id="apropos" class="apropos">
+        <div>
+            <h2 class="h2pro">A propos</h2>
+            <p>
+                Je m'appelle <span>Celys Fritz-Gérald</span>, passionné par la<br> création de sites web modernes et interactifs.<br> 
+                <br> Je suis actuellement étudiant en <span>Developpement web</span>,<br> et je cherche a ameliorer mes Compétences 
+                en JavaScript, HTML et CSS.<br> <br>
+                J'adore transformer mes idées en projets concrets <br> et experimenter avec les nouvelles téchnologies.<br> 
+            </p>
+            <a href="CV.pdf" target="_blank" class="btn">Télecharger Mon CV</a>
+        </div>
+        <div>
+            <img src="RA1F.jpg" width="300" height="200" alt="image de profil" class="imapro">
+        </div>
+    </section>
+            <h2>Mes Projets</h2>
+
+    <section id="projets" class="projets">
+        <div class="pro">
+            <p>Un calculateur hypotecaire qui permet de calculer des prets hypotecaire</p>
+            <p>#html, #css, #javascript</p>
+            <a href="pret.html" target="_blank" class="btn">Voir</a>
+        </div>
+        <div class="pro">
+            <p>Un horloge qui permet de regarder l'heure en temps réel </p>
+            <p>#html, #css, #javascript</p>
+            <a href="horloge.html" target="_blank" class="btn">Voir</a>
+        </div>
+        <div class="pro">
+            <p>Un programme qui permet de manipuler des chaines de caracteres</p>
+            <p>#html, #css, #javascript</p>
+            <a href="manip.html" target="_blank" class="btn">Voir</a>
+        </div>
+    </section>
+    <section id="competences" class="competences">
+        <h2>Mes Compétences</h2>
+        <div class="skills-wrapper">
+
+    <div class="skills-column">
+        <h2>Frontend</h2>
+
+        <div class="skill">
+            <span>HTML5</span>
+            <div class="progress">
+                <div class="progress-bar html" data-value="80"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>CSS3</span>
+            <div class="progress">
+                <div class="progress-bar css" data-value="55"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>JavaScript</span>
+            <div class="progress">
+                <div class="progress-bar jquery" data-value="40"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="skills-column">
+        <h2>Backend</h2>
+
+        <div class="skill">
+            <span>Python</span>
+            <div class="progress">
+                <div class="progress-bar python" data-value="80"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>PHP</span>
+            <div class="progress">
+                <div class="progress-bar php" data-value="50"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>jQuery</span>
+            <div class="progress">
+                <div class="progress-bar jquery" data-value="35"></div>
+            </div>
+        </div>
+    </div>
+
+</div>
+    
+    
+    </section>
+<section id="contact" class="Contact">
+    
+    <form action="mailto:celysfritzgerald39@gmail.com" 
+      method="POST" 
+      enctype="text/plain"
+      class="contact-form">
+
+    <h3>Vous avez un <span>projet en tête? </span> <br>n'hesitez pas a me <span>contacter</span></h3>
+
+    <input type="text" name="Nom" placeholder="Votre nom" required>
+
+    <input type="email" name="Email" placeholder="Votre email" required>
+
+    <textarea name="Message" placeholder="Votre message" required></textarea>
+
+    <button type="submit">Envoyer</button>
+
+</form>
+</section> 
+<footer class="footer">
+    <div>
+        <p>
+            Designed by <span>Celys Fritz-Gérald</span> with HTML, CSS and JavaScript
+        </p>
+        <p>
+            Tous droits reservées- 2026
+        </p>
+    </div>
+    <div>
+        <p>Tel: 3910-2160</p>
+        <p><Address>Adrese: Sud,Desbas d'Aquin</Address></p>
+    </div>
+</footer>
+   
+    <script>
+document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll(".progress-bar").forEach(bar => {
+        bar.style.width = bar.dataset.value + "%";
+    });
+});
+</script>
+
+    
+</body>
+</html>

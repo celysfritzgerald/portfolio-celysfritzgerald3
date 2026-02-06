@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Horloge</title>
+</head>
+<body onload="afficherHeure()">
+  <input type="text" id="heure" readonly>
+
+  <script>
+    function afficherHeure() {
+      let d = new Date();
+      let h = String(d.getHours()).padStart(2,'0');
+      let m = String(d.getMinutes()).padStart(2,'0');
+      let s = String(d.getSeconds()).padStart(2,'0');
+      document.getElementById('heure').value = h + ":" + m + ":" + s;
+      setTimeout(afficherHeure, 1000);
+    }
+  </script>
+</body>
+</html>
